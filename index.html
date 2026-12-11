@@ -1,1 +1,158 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>403</title></head><body></body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Desa [Nama Desa] - Kec. [Kecamatan], Kab./Kota [Kabupaten]</title>
+  <meta name="description" content="Website resmi profil Desa [Nama Desa], Kecamatan [Kecamatan], [Kabupaten], Sulawesi Utara. Informasi profil, pemerintahan, potensi, UMKM, dan kegiatan desa.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">Desa [Nama Desa]</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+      <nav id="navMenu" class="nav-menu">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#pemerintahan">Pemerintahan</a>
+        <a href="#potensi">Potensi</a>
+        <a href="#umkm">UMKM</a>
+        <a href="#berita">Berita</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== BERANDA ===== -->
+    <section id="beranda" class="hero">
+      <div class="container hero-inner">
+        <h1>Selamat Datang di Desa [Nama Desa]</h1>
+        <p>Kecamatan [Kecamatan], [Kabupaten/Kota], Sulawesi Utara</p>
+        <a href="#profil" class="btn">Kenali Desa Kami</a>
+      </div>
+    </section>
+
+    <!-- ===== PROFIL ===== -->
+    <section id="profil" class="section">
+      <div class="container">
+        <h2>Profil Desa</h2>
+        <div class="grid-2">
+          <div>
+            <h3>Sejarah Singkat</h3>
+            <p>[Tulis sejarah singkat desa di sini. Minta bahan dari perangkat desa atau tokoh masyarakat.]</p>
+            <h3>Letak dan Batas Wilayah</h3>
+            <ul class="list">
+              <li>Utara: [Berbatasan dengan ...]</li>
+              <li>Selatan: [Berbatasan dengan ...]</li>
+              <li>Timur: [Berbatasan dengan ...]</li>
+              <li>Barat: [Berbatasan dengan ...]</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Visi</h3>
+            <p>[Visi desa]</p>
+            <h3>Misi</h3>
+            <ol class="list">
+              <li>[Misi 1]</li>
+              <li>[Misi 2]</li>
+              <li>[Misi 3]</li>
+            </ol>
+          </div>
+        </div>
+
+        <h3>Data Ringkas Desa</h3>
+        <p class="note">Tampilkan angka rekap saja. Jangan cantumkan data pribadi warga seperti NIK atau nomor KK.</p>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">[0000]</span><span>Jumlah Penduduk</span></div>
+          <div class="stat"><span class="stat-num">[000]</span><span>Kepala Keluarga</span></div>
+          <div class="stat"><span class="stat-num">[0]</span><span>Jumlah Jaga/Dusun</span></div>
+          <div class="stat"><span class="stat-num">[00 ha]</span><span>Luas Wilayah</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PEMERINTAHAN ===== -->
+    <section id="pemerintahan" class="section alt">
+      <div class="container">
+        <h2>Pemerintahan Desa</h2>
+        <div id="perangkatList" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===== POTENSI ===== -->
+    <section id="potensi" class="section">
+      <div class="container">
+        <h2>Potensi Desa</h2>
+        <div id="potensiList" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===== UMKM ===== -->
+    <section id="umkm" class="section alt">
+      <div class="container">
+        <h2>UMKM Desa</h2>
+        <p class="note">Tampilkan usaha hanya dengan izin pemilik.</p>
+        <input type="search" id="umkmSearch" class="search" placeholder="Cari UMKM atau produk...">
+        <div id="umkmList" class="cards"></div>
+        <p id="umkmEmpty" class="note" hidden>UMKM tidak ditemukan.</p>
+      </div>
+    </section>
+
+    <!-- ===== BERITA ===== -->
+    <section id="berita" class="section">
+      <div class="container">
+        <h2>Berita dan Kegiatan</h2>
+        <div id="beritaList" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===== GALERI ===== -->
+    <section id="galeri" class="section alt">
+      <div class="container">
+        <h2>Galeri</h2>
+        <div id="galeriList" class="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAK ===== -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2>Kontak</h2>
+        <div class="grid-2">
+          <div>
+            <h3>Kantor Desa [Nama Desa]</h3>
+            <p>[Alamat lengkap kantor desa]</p>
+            <p>Telepon/WhatsApp: [08xx-xxxx-xxxx]</p>
+            <p>Email: [email desa]</p>
+            <p>Jam pelayanan: [Senin-Jumat, 08.00-15.00 WITA]</p>
+            <p>
+              <a href="#" target="_blank" rel="noopener">Facebook</a> |
+              <a href="#" target="_blank" rel="noopener">Instagram</a>
+            </p>
+          </div>
+          <div>
+            <!-- Ganti src dengan kode embed dari Google Maps (Bagikan > Sematkan peta) -->
+            <iframe class="map" title="Peta lokasi kantor desa"
+              src="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="tahun"></span> Pemerintah Desa [Nama Desa]. Website dibuat oleh Mahasiswa KKT 150 Universitas Sam Ratulangi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
